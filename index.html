@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donia | Web Designer</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff9fb;
+    color: #594653;
+    line-height: 1.7;
+}
+
+header {
+    background: #f4c6d5;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #9e5273;
+    font-size: 30px;
+}
+
+nav {
+    margin-top: 12px;
+}
+
+nav a {
+    color: #594653;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+.hero {
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    color: #b65d80;
+    font-size: 36px;
+}
+
+.hero p {
+    margin: 15px auto;
+    max-width: 550px;
+}
+
+.btn {
+    display: inline-block;
+    background: #b65d80;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: #8f3f60;
+}
+
+section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #b65d80;
+    margin-bottom: 20px;
+}
+
+.about {
+    background: white;
+    margin: 20px;
+    border-radius: 18px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: #f4c6d5;
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.project {
+    background: white;
+    max-width: 420px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+.project h3 {
+    color: #9e5273;
+    margin-bottom: 10px;
+}
+
+.contact {
+    background: #f4c6d5;
+}
+
+footer {
+    padding: 18px;
+    text-align: center;
+    background: #594653;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Donia Portfolio</h1>
+    <p>Creative Web Designer</p>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Hello, I'm Donia!</h2>
+    <p>
+        I create simple, beautiful and responsive
+        websites for businesses and brands.
+    </p>
+    <a href="#projects" class="btn">View My Work</a>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I'm a beginner web designer passionate
+        about creating beautiful websites.
+        I'm learning HTML and CSS and building
+        practical projects.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Responsive Design</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project">
+        <h3>Donia Beauty</h3>
+        <p>
+            A beauty salon website featuring
+            services, images and contact information.
+        </p>
+        <a
+        href="https://donia874.github.io/donia-beauty/"
+        target="_blank"
+        class="btn">
+            View Project
+        </a>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Let's Work Together</h2>
+    <p>Have a project in mind? Let's talk!</p>
+    <p>Contact me for your next website.</p>
+</section>
+
+<footer>
+    <p>© 2026 Donia Portfolio. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
